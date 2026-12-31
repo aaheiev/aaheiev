@@ -9,22 +9,18 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro",
-    "test": "vitest run",
-    "test:watch": "vitest"
+    "astro": "astro"
   },
   "dependencies": {
-    "@fortawesome/fontawesome-free": "^7.3.1",
     "astro": "^7.4.4",
-    "bootstrap": "^5.3.8"
+    "bootstrap": "^5.3.8",
+    "bootstrap-icons": "1.8.1"
   },
   "allowScripts": {
     "fsevents@2.3.3": true
   },
   "devDependencies": {
-    "fast-check": "^4.10.2",
-    "happy-dom": "^21.0.4",
-    "sass": "^1.107.1",
-    "vitest": "^5.1.0"
+    "playwright": "1.65.1",
+    "sass": "^1.107.1"
   }
 }

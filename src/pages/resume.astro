@@ -1,0 +1,109 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { experience } from '../components/experience';
+import { education } from '../components/education';
+import { skills } from '../components/skills';
+
+---
+<Layout title="Resume - Start Bootstrap Theme" bodyClass="d-flex flex-column h-100 bg-light">
+  <div class="container px-5 my-5">
+    <div class="text-center mb-5">
+      <h1 class="display-5 fw-bolder mb-0"><span class="text-gradient d-inline">Resume</span></h1>
+    </div>
+    <div class="row gx-5 justify-content-center">
+      <div class="col-lg-11 col-xl-9 col-xxl-8">
+        <section>
+          <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
+            <h2 class="text-primary fw-bolder mb-0">Experience</h2>
+            <!-- Set the link href target to a PDF file within your project -->
+            <a class="btn btn-primary px-4 py-2 text-nowrap" href="#!">
+              <div class="d-inline-block bi bi-download me-2"></div>
+              Download Resume
+            </a>
+          </div>
+          {experience.map((e, i) => (
+            <div class="card shadow-sm border-0 rounded-4 mb-4">
+              <div class="card-body p-4">
+                <div class:list={['row g-4', { 'flex-lg-row-reverse': i % 2 === 0 }]}>
+                  <div class="col-lg-8">
+                    <h3 class="h5 fw-bolder mb-2">{e.title}</h3>
+                    <div class="small text-muted mb-3">
+                      {e.url ? (
+                        <a class="fw-semibold text-decoration-none" href={e.url} target="_blank" rel="noopener noreferrer">{e.company}</a>
+                      ) : (
+                        <span class="fw-semibold text-body">{e.company}</span>
+                      )}
+                      {e.note && <span> {e.note}</span>}
+                      <span class="mx-1">&middot;</span>{e.place}
+                    </div>
+                    <ul class="mb-0 ps-3 small">
+                      {e.bullets.map((b) => <li class="mb-2">{b}</li>)}
+                    </ul>
+                  </div>
+                  <div class="col-lg-4">
+                    <div class="bg-light p-3 rounded-4 h-100">
+                      <div class="text-primary fw-bolder small text-uppercase mb-2">{e.period}</div>
+                      <div class="d-flex flex-wrap gap-1">
+                        {e.tech.split(',').map((t) => (
+                          <span class="badge rounded-pill bg-white text-body-secondary border fw-normal px-2 py-1" style="font-size: 0.75rem;">{t.trim()}</span>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          ))}
+        </section>
+
+        <section class="mt-5">
+          <h2 class="text-secondary fw-bolder mb-4">Education</h2>
+          {education.map((e) => (
+            <div class="card shadow-sm border-0 rounded-4 mb-4">
+              <div class="card-body p-4">
+                <div class="row g-4">
+                  <div class="col-lg-4">
+                    <div class="bg-light p-3 rounded-4 h-100">
+                      <div class="text-secondary fw-bolder small text-uppercase">{e.period}</div>
+                    </div>
+                  </div>
+                  <div class="col-lg-8">
+                    <h3 class="h5 fw-bolder mb-2">{e.field}</h3>
+                    <div class="small text-muted">
+                      {e.url ? (
+                        <a class="fw-semibold text-decoration-none" href={e.url} target="_blank" rel="noopener noreferrer">{e.school}</a>
+                      ) : (
+                        <span class="fw-semibold text-body">{e.school}</span>
+                      )}
+                      {e.code && <span class="mx-1">&middot;</span>}{e.code}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          ))}
+        </section>
+
+        <section class="mt-5">
+          <div class="card shadow-sm border-0 rounded-4">
+            <div class="card-body p-4">
+              <div class="d-flex align-items-center mb-4">
+                <div class="feature bg-primary bg-gradient-primary-to-secondary text-white rounded-3 me-3">
+                  <i class="bi bi-tools"></i>
+                </div>
+                <h2 class="h3 fw-bolder mb-0"><span class="text-gradient d-inline">Professional Skills</span></h2>
+              </div>
+              <div class="row row-cols-1 row-cols-md-3 g-4">
+                {skills.map((item) => (
+                  <div class="col">
+                    <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">{item}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</Layout>

@@ -7,13 +7,19 @@ projects:
     period: 2026-04-01 - now
     location: Amsterdam, The Netherlands
     description: |
-      EuroCTP is a European conference focused on the latest advancements in computational and theoretical physics. It brings together researchers, academics, and industry professionals to discuss cutting-edge research, share insights, and foster collaborations in the field of physics.
+      Design, build, automate and secure AWS cloud and On-Premise infrastructure and processes.
+      - Fully automated application deploy and infrastructure management with Ansible and GitHub Actions for On-Prem.
+      - Automated and secured identity management. Implemented self-service for group membership.
+      - Implemented disaster recovery process
+      - Improved SDLC, implemented security and quality gates.
+      - Implemented privileges access management via Teleport
     key_technologies:
       - AWS
+      - AWS EKS
+      - AWS Networking
       - AWS Direct Connections
       - On-Premise
       - Low-latency trading networking
-      - EKS
       - Kubernetes
       - Podman
       - Containers
@@ -36,17 +42,18 @@ projects:
       - Azure EntraID
       - Keycloak
       - Azure Sentinel
-      - SEM
+      - SIEM
       - Vulnerability Management
+      - Code Security
       - GitOps
       - FinOps
       - Disaster Recovery
       - ServiceNow CMDB
-- 2023:
+- 2023-07:
     company: BackBase (GrandCentral)
     title: Principal Systems / Platform Engineer
     url: https://www.backbase.com/grandcentral
-    period: 2023-01-01 - 2026-03-31
+    period: 2023-07-01 - 2026-03-31
     location: Amsterdam, The Netherlands
     description: |
       Design, build and run integration API platform for multi-tenant / multi-environment banking.
@@ -56,6 +63,7 @@ projects:
       - Implemented GitOps for Kubernetes workload management using ArgoCD
       - Implemented Development environment for low code platform based on Knative and Camel-K
       - Implemented observability, security monitoring SOC controls and incident management.
+      - Designed and implemented PKI for client MTLS
     key_technologies:
       - Azure
       - AKS

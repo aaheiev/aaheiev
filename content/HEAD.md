@@ -1,6 +1,6 @@
 # Andrii Aheiev
 
-## Principal / Platform Engineer | Cloud Infrastructure | DevOps & SRE | DevSecOps | FinTech
+## Principal / Platform Engineer | Cloud Infrastructure | DevSecOps & SRE | FinTech
 
 > Design, secure and automate cloud infrastructure and processes
 
