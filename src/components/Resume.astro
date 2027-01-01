@@ -1,0 +1,95 @@
+---
+import Company from './Company.astro';
+import SectionHeading from './SectionHeading.astro';
+import ExperienceDescription from './ExperienceDescription.astro';
+import { experience } from './experience';
+import { education } from './education';
+import { skills } from './skills';
+
+const visibleTechCount = 5;
+---
+
+<header class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-5">
+  <div>
+    <SectionHeading>Resume</SectionHeading>
+    <ul class="section-tagline resume-tagline list-unstyled">
+      <li>Platform engineering</li>
+      <li>Infrastructure</li>
+      <li>DevSecOps &amp; SRE</li>
+    </ul>
+  </div>
+  <a class="btn btn-primary" href="/resume/simple">
+    <i class="bi bi-printer me-2" aria-hidden="true"></i>Print-friendly resume
+  </a>
+</header>
+
+<section>
+  <h3>Professional skills</h3>
+  <ul class="panel skills list-unstyled mb-0">
+    {skills.map(({ category, icon, tools }) => (
+      <li>
+        <i class={`bi bi-${icon}`} aria-hidden="true"></i>
+        <div>
+          <strong>{category}</strong>
+          <p>{tools.join(', ')}</p>
+        </div>
+      </li>
+    ))}
+  </ul>
+</section>
+
+<section>
+  <h3>Experience</h3>
+  <div class="panel experience">
+    {experience.map((job) => (
+      <article class="entry">
+        <header class="meta">
+          <p class="period">
+            <i class="bi bi-briefcase me-2" aria-hidden="true"></i>{job.period}
+          </p>
+          <div class="company">
+            <Company parts={job.company} />
+          </div>
+          <div class="small mt-1">{job.place}</div>
+        </header>
+        <div class="role">
+          <h4>{job.title}</h4>
+          <ExperienceDescription description={job.description} />
+        </div>
+        <div class="technologies">
+          <strong>Technologies</strong>
+          <p>{job.technologies.slice(0, visibleTechCount).join(', ')}</p>
+          {job.technologies.length > visibleTechCount && (
+            <details>
+              <summary>
+                <span class="more">Show {job.technologies.length - visibleTechCount} more</span>
+                <span class="less">Show fewer</span>
+                <span class="visually-hidden"> technologies for {job.companyName}</span>
+              </summary>
+              <p>{job.technologies.slice(visibleTechCount).join(', ')}</p>
+            </details>
+          )}
+        </div>
+      </article>
+    ))}
+  </div>
+</section>
+
+<section>
+  <h3>Education</h3>
+  <ul class="panel education list-unstyled mb-0">
+    {education.map((entry) => (
+      <li>
+        <i class="bi bi-mortarboard" aria-hidden="true"></i>
+        <div>
+          <h4>{entry.field}</h4>
+          {entry.url ? <a href={entry.url}>{entry.school}</a> : entry.school}
+        </div>
+        <div class="education-meta">
+          <span class="period">{entry.period.replace(' - ', ' – ')}</span>
+          {entry.code && <span>{entry.code}</span>}
+        </div>
+      </li>
+    ))}
+  </ul>
+</section>

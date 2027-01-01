@@ -1,0 +1,80 @@
+---
+import Company from '../../components/Company.astro';
+import ExperienceDescription from '../../components/ExperienceDescription.astro';
+import ResumeLayout from '../../layouts/ResumeLayout.astro';
+import { experience } from '../../components/experience';
+import { education } from '../../components/education';
+import { skills } from '../../components/skills';
+import { techSkills } from '../../components/tech-skills';
+
+const profile = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Andrii Aheiev',
+  knowsAbout: techSkills.map(({ category, skill, experience }) => ({
+    '@type': 'DefinedTerm',
+    name: skill || category,
+    ...(category && skill && { inDefinedTermSet: { '@type': 'DefinedTermSet', name: category } }),
+    description: `Experience: ${experience}`,
+  })),
+};
+
+// Escape HTML delimiters so Markdown content cannot close the JSON-LD script.
+const profileJson = JSON.stringify(profile).replaceAll('<', '\\u003c');
+---
+
+<ResumeLayout title="Andrii Aheiev | Resume">
+  <article class="simple-resume container px-4 py-4">
+    <header>
+      <button class="btn float-sm-end mb-3 d-print-none" id="print-resume">
+        Print / Save as PDF
+      </button>
+      <h1 class="fw-bolder">Andrii Aheiev</h1>
+      <p class="lead fw-semibold">Principal Platform Engineer</p>
+      <p>
+        I design, secure and automate infrastructure across public and private clouds.
+        I have over 15 years of experience in platform engineering, including five in fintech.
+      </p>
+      <a href="https://www.linkedin.com/in/aaheiev">linkedin.com/in/aaheiev</a>
+      &middot; <a href="https://github.com/aaheiev">github.com/aaheiev</a>
+    </header>
+
+    <section>
+      <h2>Technical skills</h2>
+      <ul class="list-unstyled small row row-cols-1 row-cols-md-2 gy-1">
+        {skills.map(({ category, tools }) => <li>{`${category}: ${tools.join('/')}`}</li>)}
+      </ul>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      {experience.map((job) => (
+        <section class="mb-4">
+          <div class="d-flex flex-wrap justify-content-between gap-1">
+            <h3 class="h5 fw-bold">{job.title}</h3>
+            <span class="small fw-semibold">{job.period}</span>
+          </div>
+          <p class="mb-2">
+            <Company parts={job.company} /> &middot; {job.place}
+          </p>
+          <ExperienceDescription description={job.description} />
+          <p class="small text-muted">{job.technologies.join(', ')}</p>
+        </section>
+      ))}
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      {education.map((entry) => (
+        <p>
+          <strong>{entry.field}</strong> &middot; {entry.period}<br />
+          {entry.url ? <a href={entry.url}>{entry.school}</a> : entry.school}
+          {entry.code && <span> &middot; {entry.code}</span>}
+        </p>
+      ))}
+    </section>
+  </article>
+  <script type="application/ld+json" is:inline set:html={profileJson}></script>
+</ResumeLayout>
+
+<script src="../../scripts/print-resume.js"></script>

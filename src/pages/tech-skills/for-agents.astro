@@ -1,0 +1,28 @@
+---
+import { techSkills as skills } from '../../components/tech-skills';
+import AgentLayout from '../../layouts/AgentLayout.astro';
+---
+
+<AgentLayout title="Technical skills">
+  <p>Experience ranges apply to the named skill or, for category-only rows, the category itself.
+    “Not specified” means no rating was provided.</p>
+  <table>
+    <caption>{skills.length} entries from TECH_SKILLS.md</caption>
+    <thead>
+      <tr>
+        <th scope="col">Category</th>
+        <th scope="col">Skill</th>
+        <th scope="col">Experience</th>
+      </tr>
+    </thead>
+    <tbody>
+      {skills.map(({ category, skill, stars, experience }) => (
+        <tr>
+          <td>{category || 'Uncategorized'}</td>
+          <td>{skill || 'Category only'}</td>
+          <td data-stars={stars.length || undefined}>{experience}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</AgentLayout>

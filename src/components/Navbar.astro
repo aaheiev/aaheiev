@@ -1,28 +1,30 @@
 ---
-// Navigation bar for the Grayscale theme.
+const links = ['Home', 'About', 'Resume', 'Contact'];
+const base = Astro.url.pathname === '/' ? '' : '/';
 ---
 
-<nav id="mainNav" class="navbar navbar-expand-lg navbar-light fixed-top">
-  <div class="container px-4 px-lg-5">
-    <a class="navbar-brand" href="#page-top">Start Bootstrap</a>
+<nav id="mainNav" class:list={["fixed-top navbar navbar-expand-lg navbar-light py-3", { "over-home": !base }]}>
+  <div class="site-container d-flex flex-wrap align-items-center justify-content-between">
+    <a class="navbar-brand" href={base + "#home"}><span class="fw-bolder">A.Aheiev</span></a>
     <button
-      class="navbar-toggler navbar-toggler-right"
+      class="navbar-toggler"
       type="button"
       data-bs-toggle="collapse"
-      data-bs-target="#navbarResponsive"
-      aria-controls="navbarResponsive"
+      data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent"
       aria-expanded="false"
       aria-label="Toggle navigation"
     >
-      Menu
-      <i class="fas fa-bars"></i>
+      <span class="navbar-toggler-icon"></span>
     </button>
-    <div id="navbarResponsive" class="collapse navbar-collapse">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-        <li class="nav-item"><a class="nav-link" href="#techskills">Tech Skills</a></li>
-        <li class="nav-item"><a class="nav-link" href="#signup">Contact</a></li>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
+        {links.map((l) => (
+          <li class="nav-item"><a class="nav-link" href={base + '#' + l.toLowerCase()}>{l}</a></li>
+        ))}
       </ul>
     </div>
   </div>
 </nav>
+
+<script src="../scripts/navbar.ts"></script>

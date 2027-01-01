@@ -1,0 +1,25 @@
+---
+import AgentLinks from '../components/AgentLinks.astro';
+import '../styles/components/_agent-page.scss';
+
+interface Props {
+  title: string;
+}
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Andrii Aheiev | {title}</title>
+    <AgentLinks />
+  </head>
+  <body>
+    <main class="agent-page">
+      <h1>Andrii Aheiev — {title}</h1>
+      <slot />
+    </main>
+  </body>
+</html>

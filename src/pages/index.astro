@@ -1,20 +1,30 @@
 ---
-import OnePageLayout from '../layouts/OnePageLayout.astro';
-import Navbar from '../components/Navbar.astro';
-import Masthead from '../components/Masthead.astro';
 import About from '../components/About.astro';
-import TechSkills from '../components/TechSkills.astro';
-import MessageMe from '../components/MessageMe.astro';
+import Layout from '../layouts/Layout.astro';
+import Resume from '../components/Resume.astro';
 import Contact from '../components/Contact.astro';
-import Footer from '../components/Footer.astro';
+import Home from '../components/Home.astro';
 ---
 
-<OnePageLayout>
-  <Navbar />
-  <Masthead />
-  <About />
-  <TechSkills />
-  <MessageMe />
-  <Contact />
-  <Footer />
-</OnePageLayout>
+<Layout title="Andrii Aheiev | Platform Engineering">
+  <header id="home" class="page-section">
+    <div class="site-container">
+      <Home />
+    </div>
+  </header>
+  <section id="about" class="page-section bg-white">
+    <div class="site-container text-center">
+      <About />
+    </div>
+  </section>
+  <section id="resume" class="page-section bg-light">
+    <div class="site-container">
+      <Resume />
+    </div>
+  </section>
+  <section id="contact" class="page-section bg-white border-top">
+    <div class="site-container">
+      <Contact />
+    </div>
+  </section>
+</Layout>

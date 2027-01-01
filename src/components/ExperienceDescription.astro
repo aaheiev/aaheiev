@@ -1,0 +1,12 @@
+---
+import { marked } from 'marked';
+
+interface Props {
+  description: string;
+}
+
+// Only render trusted, repository-authored YAML. Marked preserves inline HTML.
+const html = marked.parse(Astro.props.description, { async: false });
+---
+
+<div class="experience-description" set:html={html} />

@@ -9,22 +9,26 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro",
-    "test": "vitest run",
-    "test:watch": "vitest"
+    "astro": "astro"
   },
   "dependencies": {
-    "@fortawesome/fontawesome-free": "^7.3.1",
-    "astro": "^7.4.4",
-    "bootstrap": "^5.3.8"
+    "astro": "^7.5.8",
+    "bootstrap": "^5.3.9",
+    "bootstrap-icons": "1.13.2",
+    "marked": "^18.4.5",
+    "yaml": "^2.9.1"
   },
   "allowScripts": {
-    "fsevents@2.3.3": true
+    "fsevents@2.3.3": true,
+    "@parcel/watcher": false
   },
   "devDependencies": {
-    "fast-check": "^4.10.2",
-    "happy-dom": "^21.0.4",
-    "sass": "^1.107.1",
-    "vitest": "^5.1.0"
+    "sass": "^1.109.0"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    }
   }
 }

@@ -1,19 +1,27 @@
 ---
 projects:
 - 2026-04:
-    company: EuroCTP
+    company: '[EuroCTP B.V.](https://euroctp.eu)'
     title: Principal Systems Engineer / Lead DevOps
-    url: https://euroctp.eu
     period: 2026-04-01 - now
     location: Amsterdam, The Netherlands
     description: |
-      EuroCTP is a European conference focused on the latest advancements in computational and theoretical physics. It brings together researchers, academics, and industry professionals to discuss cutting-edge research, share insights, and foster collaborations in the field of physics.
+      Design, build, automate and secure AWS cloud and On-Premise infrastructure and processes.
+      - Fully automated application deploy and infrastructure management with Ansible and GitHub Actions for On-Prem.
+      - Cut monthly AWS cost by about 30% with savings plans and infrastructure optimization.
+      - Automated and secured identity management. Implemented self-service for group membership.
+      - Implemented disaster recovery process
+      - Improved SDLC, implemented security and quality gates.
+      - Implemented privileges access management via Teleport
     key_technologies:
       - AWS
+      - AWS Kiro
+      - AWS EKS
+      - AWS Networking
       - AWS Direct Connections
+      - AWS Cost optimization
       - On-Premise
       - Low-latency trading networking
-      - EKS
       - Kubernetes
       - Podman
       - Containers
@@ -36,17 +44,17 @@ projects:
       - Azure EntraID
       - Keycloak
       - Azure Sentinel
-      - SEM
+      - SIEM
       - Vulnerability Management
+      - Code Security
       - GitOps
       - FinOps
       - Disaster Recovery
       - ServiceNow CMDB
-- 2023:
-    company: BackBase (GrandCentral)
+- 2023-07:
+    company: '[BackBase (GrandCentral)](https://www.backbase.com/grandcentral)'
     title: Principal Systems / Platform Engineer
-    url: https://www.backbase.com/grandcentral
-    period: 2023-01-01 - 2026-03-31
+    period: 2023-07-01 - 2026-03-31
     location: Amsterdam, The Netherlands
     description: |
       Design, build and run integration API platform for multi-tenant / multi-environment banking.
@@ -56,6 +64,7 @@ projects:
       - Implemented GitOps for Kubernetes workload management using ArgoCD
       - Implemented Development environment for low code platform based on Knative and Camel-K
       - Implemented observability, security monitoring SOC controls and incident management.
+      - Designed and implemented PKI for client MTLS
     key_technologies:
       - Azure
       - AKS
@@ -88,9 +97,8 @@ projects:
       - Automation
       - SOC2 compliance
 - 2021-07:
-    company: BUX
+    company: '[BUX B.V.](https://getbux.com)'
     title: Senior DevOps Engineer
-    url: https://getbux.com
     period: 2021-07-01 - 2023-06-30
     location: Amsterdam, The Netherlands
     description: |
@@ -115,14 +123,14 @@ projects:
       - Istio
       - Elasticsearch
 - 2021-01:
-    company: ABN AMRO (contract via Infosys)
+    company: '[ABN AMRO](https://www.abnamro.nl) (contract via Infosys)'
     title: Senior IT Engineer
-    url: https://www.abnamro.nl
     period: 2021-01-01 - 2021-06-30
     location: Amsterdam, The Netherlands
     description: |
-      Created Ansible / Azure DevOps workflows as Configuration as Code and migrated 
-      the Murex application stack from on-premise data center to Azure Cloud.
+      Migrate Murex from On-Prem to Azure Cloud
+      - Automated Murex configuration with Ansible and Azure DevOps
+      - Automated provisioning of large-size Oracle data volumes with Azure NetApps
     key_technologies:
       - Azure
       - Ansible
@@ -134,11 +142,8 @@ projects:
       - PowerShell
       - NetApp Volumes
 - 2020-02:
-    company: ING (XLinQ, contract via Levy Professionals)
+    company: '[ING](http://ing.nl) ([XLinQ](https://www.xlinq.io), contract via Levy Professionals)'
     title: Site Reliability Engineer
-    urls:
-      - http://ing.nl
-      - https://www.xlinq.io
     period: 2020-02-01 - 2020-12-31
     location: Amsterdam, The Netherlands
     description: |
@@ -166,17 +171,16 @@ projects:
       - Aqua Security Monitoring
       - Application Security
 - 2018-06:
-    company: PitneyBowes
+    company: '[PitneyBowes](https://www.pitneybowes.com)'
     title: Senior DevOps Engineer
-    url: https://www.pitneybowes.com
     period: 2018-06-01 - 2020-01-31
     location: TX, USA, Remote
     description: |
-      - Migrated a complex .NET event-processing application from Linux VM's to containers and Kubernetes.
-      and created a set of microservices.
+      Migrated a complex .NET event-processing application from Linux VM's to containers and Kubernetes.
+      - Automated CI/CD for containers and Kubernetes
       - Implemented events synchronization from Kafka to AWS Kinesis.
       - Migrated infrastructure from Azure to AWS (development and CI/CD).
-      - ML prediction app pipelines and model deployment.
+      - Implemented ML pipelines and model deployment.
     key_technologies:
       - CI / CD
       - Docker
@@ -206,6 +210,8 @@ projects:
     description: |
       Designed, implemented and supported private and public cloud infrastructure for 
       various web applications.
+      - Cloud and hybrid infrastructure for high-load web
+      - Prepared and certified infrastructure / application PCI DSS
     key_technologies:
       - Puppet
       - VMware

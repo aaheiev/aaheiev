@@ -1,0 +1,28 @@
+.about {
+  display: grid;
+  gap: 1.5rem;
+  line-height: 1.65;
+  aside {
+    border-top: 1px solid var(--bs-border-color);
+    padding-top: 1.5rem;
+  }
+  strong {
+    color: $link-color;
+    font-family: $font-family-sans-serif;
+    font-size: clamp(2.25rem, 4vw, 3rem);
+    line-height: 1.2;
+    letter-spacing: -.04em;
+  }
+  @include media-breakpoint-up(md) {
+    & {
+      grid-template-columns: 13fr 7fr;
+      align-items: center;
+      gap: 2rem;
+    }
+    aside {
+      border-top: 0;
+      border-left: 1px solid var(--bs-border-color);
+      padding: 0 0 0 2rem;
+    }
+  }
+}

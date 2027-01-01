@@ -1,0 +1,8 @@
+---
+interface Props {
+  parts: { text: string; href?: string }[];
+}
+const { parts } = Astro.props;
+---
+
+{parts.map(({ text, href }) => href ? <a href={href}>{text}</a> : text)}

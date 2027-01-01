@@ -1,0 +1,25 @@
+---
+import 'bootstrap-icons/font/bootstrap-icons.css';
+import '../styles/styles.scss';
+import DocumentHead from '../components/DocumentHead.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+  title: string;
+  bodyClass?: string;
+}
+const { title, bodyClass = 'd-flex flex-column h-100' } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <DocumentHead title={title} />
+  <body class={bodyClass}>
+    <main class="flex-shrink-0 site-main">
+      <Navbar />
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

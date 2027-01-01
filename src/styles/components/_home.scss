@@ -1,0 +1,27 @@
+.home-image {
+  width: 80%;
+  max-width: 24rem;
+}
+
+#home {
+  background: linear-gradient(rgba($brown, .83), rgba($brown, .83)),
+    url('/assets/bg-masthead.jpg') center / cover;
+  color: white;
+
+  .section-tagline { color: rgba(white, .9); }
+  .home-specialties {
+    font: 700 .9rem/1.65 $font-family-sans-serif;
+    letter-spacing: .055em;
+    text-wrap: balance;
+  }
+  .home-image { border-radius: .75rem; }
+  h1 { overflow-wrap: anywhere; }
+
+  @include media-breakpoint-down(lg) {
+    h1::after { margin-inline: auto; }
+  }
+  @include media-breakpoint-up(lg) {
+    margin-top: -$navbar-height;
+    padding-top: calc($navbar-height + $section-padding);
+  }
+}

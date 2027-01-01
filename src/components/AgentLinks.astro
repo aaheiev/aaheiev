@@ -1,0 +1,11 @@
+---
+const pages = [
+  { href: '/tech-skills/for-agents', title: 'Technical skills and experience' },
+  { href: '/experience/for-agents', title: 'Professional experience' },
+];
+const current = Astro.url.pathname.replace(/\/$/, '');
+---
+
+{pages.filter(page => page.href !== current).map(({ href, title }) => (
+  <link rel="describedby" href={href} type="text/html" title={title} />
+))}
