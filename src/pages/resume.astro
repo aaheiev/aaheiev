@@ -1,109 +1,105 @@
 ---
+import ExperienceDescription from '../components/ExperienceDescription.astro';
 import Layout from '../layouts/Layout.astro';
 import { experience } from '../components/experience';
 import { education } from '../components/education';
 import { skills } from '../components/skills';
-
 ---
-<Layout title="Resume - Start Bootstrap Theme" bodyClass="d-flex flex-column h-100 bg-light">
-  <div class="container px-5 my-5">
-    <div class="text-center mb-5">
-      <h1 class="display-5 fw-bolder mb-0"><span class="text-gradient d-inline">Resume</span></h1>
-    </div>
-    <div class="row gx-5 justify-content-center">
-      <div class="col-lg-11 col-xl-9 col-xxl-8">
-        <section>
-          <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
-            <h2 class="text-primary fw-bolder mb-0">Experience</h2>
-            <!-- Set the link href target to a PDF file within your project -->
-            <a class="btn btn-primary px-4 py-2 text-nowrap" href="#!">
-              <div class="d-inline-block bi bi-download me-2"></div>
-              Download Resume
-            </a>
-          </div>
-          {experience.map((e, i) => (
-            <div class="card shadow-sm border-0 rounded-4 mb-4">
-              <div class="card-body p-4">
-                <div class:list={['row g-4', { 'flex-lg-row-reverse': i % 2 === 0 }]}>
-                  <div class="col-lg-8">
-                    <h3 class="h5 fw-bolder mb-2">{e.title}</h3>
-                    <div class="small text-muted mb-3">
-                      {e.url ? (
-                        <a class="fw-semibold text-decoration-none" href={e.url} target="_blank" rel="noopener noreferrer">{e.company}</a>
-                      ) : (
-                        <span class="fw-semibold text-body">{e.company}</span>
-                      )}
-                      {e.note && <span> {e.note}</span>}
-                      <span class="mx-1">&middot;</span>{e.place}
-                    </div>
-                    <ul class="mb-0 ps-3 small">
-                      {e.bullets.map((b) => <li class="mb-2">{b}</li>)}
-                    </ul>
-                  </div>
-                  <div class="col-lg-4">
-                    <div class="bg-light p-3 rounded-4 h-100">
-                      <div class="text-primary fw-bolder small text-uppercase mb-2">{e.period}</div>
-                      <div class="d-flex flex-wrap gap-1">
-                        {e.tech.split(',').map((t) => (
-                          <span class="badge rounded-pill bg-white text-body-secondary border fw-normal px-2 py-1" style="font-size: 0.75rem;">{t.trim()}</span>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          ))}
-        </section>
 
-        <section class="mt-5">
-          <h2 class="text-secondary fw-bolder mb-4">Education</h2>
-          {education.map((e) => (
-            <div class="card shadow-sm border-0 rounded-4 mb-4">
-              <div class="card-body p-4">
-                <div class="row g-4">
-                  <div class="col-lg-4">
-                    <div class="bg-light p-3 rounded-4 h-100">
-                      <div class="text-secondary fw-bolder small text-uppercase">{e.period}</div>
-                    </div>
-                  </div>
-                  <div class="col-lg-8">
-                    <h3 class="h5 fw-bolder mb-2">{e.field}</h3>
-                    <div class="small text-muted">
-                      {e.url ? (
-                        <a class="fw-semibold text-decoration-none" href={e.url} target="_blank" rel="noopener noreferrer">{e.school}</a>
-                      ) : (
-                        <span class="fw-semibold text-body">{e.school}</span>
-                      )}
-                      {e.code && <span class="mx-1">&middot;</span>}{e.code}
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          ))}
-        </section>
-
-        <section class="mt-5">
-          <div class="card shadow-sm border-0 rounded-4">
-            <div class="card-body p-4">
-              <div class="d-flex align-items-center mb-4">
-                <div class="feature bg-primary bg-gradient-primary-to-secondary text-white rounded-3 me-3">
-                  <i class="bi bi-tools"></i>
-                </div>
-                <h2 class="h3 fw-bolder mb-0"><span class="text-gradient d-inline">Professional Skills</span></h2>
-              </div>
-              <div class="row row-cols-1 row-cols-md-3 g-4">
-                {skills.map((item) => (
-                  <div class="col">
-                    <div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">{item}</div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
+<Layout title="Andrii Aheiev | Resume" bodyClass="d-flex flex-column h-100 bg-light">
+  <article class="container px-3 px-md-4 py-4 py-md-5">
+    <header class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-5">
+      <div>
+        <h1 class="display-4 fw-bolder mb-2"><span class="text-gradient">Resume</span></h1>
+        <p class="text-muted mb-0">Platform engineering &middot; Infrastructure &middot; DevSecOps &amp; SRE</p>
       </div>
-    </div>
-  </div>
+      <a class="btn btn-primary px-4 py-2" href="/resume/simple">
+        <i class="bi bi-printer me-2" aria-hidden="true"></i>Print-friendly resume
+      </a>
+    </header>
+
+    <section>
+      <h2>Professional skills</h2>
+      <ul class="panel skills list-unstyled mb-0">
+        {skills.map((skill) => {
+          const [category, details] = skill.split(': ');
+          return (
+            <li>
+              <strong>{category}</strong>
+              {details && <div class="small text-muted mt-1">{details.replaceAll('/', ' · ')}</div>}
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="panel">
+        {experience.map((job) => (
+          <section class="entry">
+            <div class="meta">
+              <p class="period">{job.period}</p>
+              <div class="fw-bold">
+                {job.url ? <a href={job.url}>{job.company}</a> : job.company}
+                {job.related.map((url) => <span> · <a href={url}>{new URL(url).hostname.replace(/^www[.]/, '')}</a></span>)}
+              </div>
+              <div class="small text-muted mt-1">{job.place}</div>
+              <p class="small text-muted mt-3 mb-0">
+                <strong class="d-block mb-1">Technologies</strong>
+                {job.tech}
+              </p>
+            </div>
+            <div>
+              <h3>{job.title}</h3>
+              <ExperienceDescription description={job.description} />
+            </div>
+          </section>
+        ))}
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="panel">
+        {education.map((entry) => (
+          <div class="entry">
+            <div class="period">{entry.period}</div>
+            <div>
+              <h3>{entry.field}</h3>
+              {entry.url ? <a href={entry.url}>{entry.school}</a> : entry.school}
+              {entry.code && <span class="text-muted"> &middot; {entry.code}</span>}
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  </article>
 </Layout>
+
+<style>
+  article { max-width: 1040px; }
+  h2 { font-size: 1.5rem; font-weight: 800; margin: 2.5rem 0 1rem; }
+  h3 { font-size: 1.2rem; font-weight: 800; line-height: 1.4; margin-bottom: .75rem; }
+  .panel {
+    background: white;
+    border: 1px solid var(--bs-border-color);
+    border-radius: 1rem;
+    padding-inline: clamp(1.25rem, 4vw, 2.5rem);
+    overflow-wrap: anywhere;
+  }
+  .entry {
+    display: grid;
+    gap: 1rem;
+    padding-block: clamp(1.5rem, 4vw, 2.25rem);
+  }
+  .entry + .entry { border-top: 1px solid var(--bs-border-color); }
+  .period { color: var(--bs-primary); font-size: .9rem; font-weight: 700; margin-bottom: .5rem; }
+  .entry a { color: inherit; text-underline-offset: .2em; text-decoration-color: #abb3cb; }
+  .entry a:hover { color: var(--bs-primary); }
+  .skills { display: grid; gap: 1.5rem; padding-block: 2rem; }
+  @media (min-width: 768px) {
+    .entry { grid-template-columns: 7fr 13fr; gap: 2rem; }
+    .skills { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>

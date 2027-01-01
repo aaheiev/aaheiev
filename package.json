@@ -12,15 +12,24 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^7.4.4",
+    "astro": "^7.5.8",
     "bootstrap": "^5.3.8",
-    "bootstrap-icons": "1.8.1"
+    "bootstrap-icons": "1.8.1",
+    "marked": "^16.4.2",
+    "yaml": "^2.9.1"
   },
   "allowScripts": {
-    "fsevents@2.3.3": true
+    "fsevents@2.3.3": true,
+    "@parcel/watcher": false
   },
   "devDependencies": {
     "playwright": "1.65.1",
     "sass": "^1.107.1"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    }
   }
 }

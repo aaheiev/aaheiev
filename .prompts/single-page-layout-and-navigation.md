@@ -1,0 +1,2 @@
+I want to moce current layout of the site to a single-page layout like in '/Users/andrii/Work/WEB/startbootstrap-creative' with similar navigation links.
+There shall be 'Home', 'About', 'Resume' and 'Contact' sections from existing pages (replacing them).

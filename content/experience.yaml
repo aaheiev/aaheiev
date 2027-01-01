@@ -9,15 +9,18 @@ projects:
     description: |
       Design, build, automate and secure AWS cloud and On-Premise infrastructure and processes.
       - Fully automated application deploy and infrastructure management with Ansible and GitHub Actions for On-Prem.
+      - Cut monthly AWS cost by about 30% with savings plans and infrastructure optimization.
       - Automated and secured identity management. Implemented self-service for group membership.
       - Implemented disaster recovery process
       - Improved SDLC, implemented security and quality gates.
       - Implemented privileges access management via Teleport
     key_technologies:
       - AWS
+      - AWS Kiro
       - AWS EKS
       - AWS Networking
       - AWS Direct Connections
+      - AWS Cost optimization
       - On-Premise
       - Low-latency trading networking
       - Kubernetes
@@ -129,8 +132,9 @@ projects:
     period: 2021-01-01 - 2021-06-30
     location: Amsterdam, The Netherlands
     description: |
-      Created Ansible / Azure DevOps workflows as Configuration as Code and migrated 
-      the Murex application stack from on-premise data center to Azure Cloud.
+      Migrate Murex from On-Prem to Azure Cloud
+      - Automated Murex configuration with Ansible and Azure DevOps
+      - Automated provisioning of large-size Oracle data volumes with Azure NetApps
     key_technologies:
       - Azure
       - Ansible
@@ -180,11 +184,11 @@ projects:
     period: 2018-06-01 - 2020-01-31
     location: TX, USA, Remote
     description: |
-      - Migrated a complex .NET event-processing application from Linux VM's to containers and Kubernetes.
-      and created a set of microservices.
+      Migrated a complex .NET event-processing application from Linux VM's to containers and Kubernetes.
+      - Automated CI/CD for containers and Kubernetes
       - Implemented events synchronization from Kafka to AWS Kinesis.
       - Migrated infrastructure from Azure to AWS (development and CI/CD).
-      - ML prediction app pipelines and model deployment.
+      - Implemented ML pipelines and model deployment.
     key_technologies:
       - CI / CD
       - Docker
@@ -214,6 +218,8 @@ projects:
     description: |
       Designed, implemented and supported private and public cloud infrastructure for 
       various web applications.
+      - Cloud and hybrid infrastructure for high-load web
+      - Prepared and certified infrastructure / application PCI DSS
     key_technologies:
       - Puppet
       - VMware
