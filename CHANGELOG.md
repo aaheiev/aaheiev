@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+## [v0.0.4](https://github.com/aaheiev/aaheiev/releases/tag/v0.0.4) — 2027-01-01
+
+### Changed
+
+- Redesigned the home section. The cloud platforms image is removed, and the specialties, tagline, title and Resume and Contact buttons are centered on all screen sizes. Spacing and type scale with the viewport.
+- Replaced the text links in the print-friendly résumé header with LinkedIn and GitHub icon buttons. The printed version still shows the full addresses.
+
+### Added
+
+- Added the site address, https://aaheiev.github.io, to the header of the print-friendly résumé.
+
 ## [v0.0.3](https://github.com/aaheiev/aaheiev/releases/tag/v0.0.3) — 2027-01-01
 
 ### Added
