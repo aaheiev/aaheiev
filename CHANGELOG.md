@@ -2,6 +2,27 @@
 
 ## Unreleased
 
+## [v0.0.3](https://github.com/aaheiev/aaheiev/releases/tag/v0.0.3) — 2027-01-01
+
+### Added
+
+- The footer now links to the current GitHub release using the version from `package.json` ([#20](https://github.com/aaheiev/aaheiev/issues/20)).
+
+### Changed
+
+- Moved LinkedIn and GitHub from the footer to Contact, above the form. Both links now include text labels.
+- Aligned the release link to the left and centered the copyright. On small screens, footer navigation moves to a second row.
+
+### Removed
+
+- Removed Facebook from the social links.
+
+## [v0.0.2](https://github.com/aaheiev/aaheiev/releases/tag/v0.0.2) — 2027-01-01
+
+- Updated the package version and lockfile. No site content or layout changes.
+
+## [v0.0.1](https://github.com/aaheiev/aaheiev/releases/tag/v0.0.1) — 2027-01-01
+
 ### Added
 
 - Added a print-friendly, grayscale résumé at `/resume/simple` with a Print / Save as PDF button. It includes all technologies for each role and omits site navigation and the footer.
@@ -29,7 +50,7 @@
 
 ## Project history
 
-Dates below identify milestones in Git history. The repository has no tagged releases.
+Dates below identify milestones before the first tagged release.
 
 ### 2026-11-15 — Astro site and résumé
 

@@ -8,16 +8,9 @@ const releaseUrl = `https://github.com/aaheiev/aaheiev/releases/tag/${tag}`;
 <footer class="bg-white mt-auto">
   <div class="site-container">
     <div class="footer-row">
-      <p class="mb-0">
-        &copy; 2027 <strong>Andrii Aheiev</strong>
-        <a class="release-version" href={releaseUrl} target="_blank" rel="noopener noreferrer"
-          aria-label={`GitHub release ${tag}`}>{tag}</a>
-      </p>
-      <nav class="social-links" aria-label="Social profiles">
-        <a href="https://www.facebook.com/andrii.ageiev" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
-        <a href="https://www.linkedin.com/in/aaheiev" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
-        <a href="https://github.com/aaheiev" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
-      </nav>
+      <a class="release-version" href={releaseUrl} target="_blank" rel="noopener noreferrer"
+         aria-label={`GitHub release ${tag}`}>{tag}</a>
+      <p class="mb-0"><strong>Andrii Aheiev</strong> &copy; 2027</p>
       <nav aria-label="Footer">
         <a href="/privacy">Privacy</a>
         <a href="/terms">Terms</a>

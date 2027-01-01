@@ -2,9 +2,17 @@
 import SectionHeading from './SectionHeading.astro';
 ---
 
-<div class="mb-4">
-  <SectionHeading>Get in touch</SectionHeading>
+<SectionHeading>Get in touch</SectionHeading>
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
   <p class="section-tagline">Let's work together!</p>
+  <nav class="social-links" aria-label="Social profiles">
+    <a href="https://www.linkedin.com/in/aaheiev" target="_blank" rel="noopener noreferrer">
+      <i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn
+    </a>
+    <a href="https://github.com/aaheiev" target="_blank" rel="noopener noreferrer">
+      <i class="bi bi-github" aria-hidden="true"></i>GitHub
+    </a>
+  </nav>
 </div>
 <!-- SB Forms contact form. Sign up at https://startbootstrap.com/solution/contact-forms to get an API token. -->
 <form id="contactForm" data-sb-form-api-token="API_TOKEN">

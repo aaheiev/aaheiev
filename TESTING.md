@@ -72,7 +72,7 @@ and Send button remain reachable. Stop preview with Ctrl+C when finished.
       Record any missing validation. The checked-in SB Forms token is a
       placeholder. Mark delivery as untested unless a test endpoint and
       test recipient are configured. Never send test messages to a live inbox.
-- [ ] Check footer social links, Privacy, Terms and Back to top. Verify that
+- [ ] Check the social links in Contact and the footer’s Privacy, Terms and Back to top links. Verify that
       navigation on the legal pages returns to the correct homepage section.
 - [ ] Use Tab and Shift+Tab to check focus order and visibility. Activate links
       with Enter and buttons or disclosure controls with Enter or Space.
