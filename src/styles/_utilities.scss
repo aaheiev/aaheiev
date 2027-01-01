@@ -1,21 +1,35 @@
-// Custom utilities to extend Bootstrap's utility classes
-
-// Background gradient utility for a primary to secondary gradient
-.bg-gradient-primary-to-secondary {
-    background: $primary;
-    background: linear-gradient(135deg, $primary 0%, $secondary 100%);
+.section-tagline {
+  margin-bottom: 0;
+  color: $gray-700;
+  font-family: $font-family-sans-serif;
+  font-size: clamp(1.0625rem, 2vw, 1.5rem);
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -.015em;
+  text-wrap: balance;
 }
 
-// Utility for creating gradient text
-// Note: When using gradient text, it is best utilized on
-// text that has the position set to inline
-.text-gradient {
-    background: -webkit-linear-gradient(315deg, $primary 0%, $secondary 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+.page-section .btn {
+  border-radius: 10rem;
+  font-size: .85rem;
+  font-weight: 700;
+  letter-spacing: .035em;
+  text-transform: uppercase;
+  padding: 1rem 2.25rem;
 }
 
-// Additional rounded border utility that uses a custom XL border radius (defined in _variables.scss)
-.rounded-4 {
-    border-radius: $border-radius-xl !important;
+.page-section .btn-primary {
+  --bs-btn-color: #{$gray-900};
+  --bs-btn-hover-bg: #{$link-color};
+  --bs-btn-hover-border-color: #{$link-color};
+  --bs-btn-hover-color: white;
+}
+
+.section-heading::after, #home h1::after {
+  content: "";
+  display: block;
+  width: 3.25rem;
+  height: .2rem;
+  margin-block: 1.25rem;
+  background: var(--bs-primary);
 }

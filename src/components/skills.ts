@@ -1,10 +1,42 @@
-export const skills: string[] = [
-  'Platform Engineering: LowCode/GitHub',
-  'Cloud: AWS/Azure/GCP',
-  'Containers: Kubernetes/Docker/Podman',
-  'IaC/Automation: Terraform/Ansible/GitOps',
-  'CI/CD: GitHub Actions/Azure DevOps/Jenkins/TeamCity',
-  'Observability/SRE: Datadog/Sentinel/Monitoring',
-  'Security: IAM/PIM/PAM/SIEM/SOC2/Vulnerability Management/DevSecOps',
-  'Languages/Platforms: Python/Linux/PowerShell',
+export const skills = [
+  {
+    category: 'Platform Engineering',
+    icon: 'layers',
+    tools: ['LowCode', 'GitHub'],
+  },
+  {
+    category: 'Cloud',
+    icon: 'cloud',
+    tools: ['AWS', 'Azure', 'GCP'],
+  },
+  {
+    category: 'Containers and Kubernetes',
+    icon: 'boxes',
+    tools: ['Kubernetes', 'ECS', 'CloudRun', 'Docker', 'Podman', 'ArgoCD', 'Operators', 'helm'],
+  },
+  {
+    category: 'IaC/Automation',
+    icon: 'gear',
+    tools: ['Terraform', 'Ansible', 'GitOps'],
+  },
+  {
+    category: 'CI/CD',
+    icon: 'arrow-repeat',
+    tools: ['GitHub Actions', 'Azure DevOps', 'Jenkins', 'TeamCity', 'Security and quality gates'],
+  },
+  {
+    category: 'Observability/SRE',
+    icon: 'activity',
+    tools: ['Datadog', 'Grafana', 'Azure Monitoring', 'Netdata'],
+  },
+  {
+    category: 'Security',
+    icon: 'shield-check',
+    tools: ['IAM', 'PIM', 'PAM', 'SIEM', 'SOC2', 'Vulnerability Management', 'DevSecOps'],
+  },
+  {
+    category: 'Languages/Platforms',
+    icon: 'terminal',
+    tools: ['Python', 'Linux', 'PowerShell', 'Ruby'],
+  },
 ];

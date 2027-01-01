@@ -1,95 +1,128 @@
-<div align="center">
-
 # Andrii Aheiev
 
-### Principal | Platform | Infrastructure | DevSecOps &amp; SRE | FinTech
+**Principal Platform Engineer**
 
-**Design, secure and automate cloud infrastructure and processes**
+I design, secure and automate infrastructure across public and private clouds. I have over 15 years of experience in platform engineering, including five in fintech.
 
-Principal/Staff platform engineer with 15+ years across private and public clouds,
-CI/CD, automation and security, with 5 years in fintech. Lead with the scope you own
-and the infrastructure problems you solve for cloud, reliability, and delivery.
+[linkedin.com/in/aaheiev](https://www.linkedin.com/in/aaheiev) · [github.com/aaheiev](https://github.com/aaheiev)
 
-</div>
+## Technical skills
 
-## Tech Skills
-
-**Platform Engineering, Cloud: AWS/Azure/GCP, Containers: Kubernetes/Docker, IaC/Automation: Terraform/Ansible/GitOps, CI/CD: GitHub Actions/Azure DevOps/Jenkins/TeamCity, Observability/SRE: Datadog/Sentinel/Monitoring, Security: DevSecOps/PAM/SIEM/SOC2/Container Security, Languages/Platforms: Python/Linux/PowerShell**
+- **Platform Engineering:** LowCode/GitHub
+- **Cloud:** AWS/Azure/GCP
+- **Containers and Kubernetes:** Kubernetes/ECS/CloudRun/Docker/Podman/ArgoCD/Operators/helm
+- **IaC/Automation:** Terraform/Ansible/GitOps
+- **CI/CD:** GitHub Actions/Azure DevOps/Jenkins/TeamCity/Security and quality gates
+- **Observability/SRE:** Datadog/Grafana/Azure Monitoring/Netdata
+- **Security:** IAM/PIM/PAM/SIEM/SOC2/Vulnerability Management/DevSecOps
+- **Languages/Platforms:** Python/Linux/PowerShell/Ruby
 
 ## Experience
 
 ### Principal Systems Engineer / Lead DevOps
 
-**Apr. 2026 – Present** · [EuroCTP](https://euroctp.eu/en) *Amsterdam, The Netherlands*
+**Apr 2026 – Present**
 
-_AWS, Azure EntraID, Low Latency Networking, On-Prem, Sentinel, IaM, PAM, Teleport, Kubernetes, EKS, Terraform, GitOps, ArgoCD, GitHub Actions, Helm, Ansible, DataDog, DevSecOps, Disaster Recovery_
+[EuroCTP B.V.](https://euroctp.eu) · Amsterdam, The Netherlands
 
-- Owned cloud and on-prem platform engineering across multiple application environments / AWS regions
-- On-prem multi-datacenter provisioning for low-latency trading applications stack
-- Identity and access management
-- Design and automation of failover and hybrid DR
-- Application and infrastructure security workflows
+Design, build, automate and secure AWS cloud and On-Premise infrastructure and processes.
 
-### Principal Systems Engineer
+- Fully automated application deploy and infrastructure management with Ansible and GitHub Actions for On-Prem.
+- Cut monthly AWS cost by about 30% with savings plans and infrastructure optimization.
+- Automated and secured identity management. Implemented self-service for group membership.
+- Implemented disaster recovery process
+- Improved SDLC, implemented security and quality gates.
+- Implemented privileges access management via Teleport
 
-**July 2023 – Mar. 2026** · [Backbase](https://www.backbase.com/grandcentral) *Amsterdam, The Netherlands*
+_AWS, AWS Kiro, AWS EKS, AWS Networking, AWS Direct Connections, AWS Cost optimization, On-Premise, Low-latency trading networking, Kubernetes, Podman, Containers, Terraform, IaC, GitHub Actions, CI / CD, DevSecOps, ArgoCD, GitOps, Helm, Consul, RedHat Enterprise Linux, Linux, Ansible, Automation, DataDog, Teleport, PAM (Privileged Access Management), Azure EntraID, Keycloak, Azure Sentinel, SIEM, Vulnerability Management, Code Security, FinOps, Disaster Recovery, ServiceNow CMDB_
 
-_Azure, AKS, APIm, GitOps, GitHub Actions, Kubernetes, Terraform, Bicep, HELM, ArgoCD, Istio, Knative, Camel-K Integration Platform, Azure APIm, mTLS, PKI, Service Operator, Python, Disaster Recovery_
+### Principal Systems / Platform Engineer
 
-- Design, build and automate infrastructure and processes for multi-tenant banking API integration platform (Azure, Terraform and GitHub Actions)
-- Hired and led a high-performing engineering team of 6 engineers
-- PKI and mTLS for multi-tenant
-- Driving SOC 2 Type I/II compliance
-- DR automation
+**Jul 2023 – Mar 2026**
+
+[BackBase (GrandCentral)](https://www.backbase.com/grandcentral) · Amsterdam, The Netherlands
+
+Design, build and run integration API platform for multi-tenant / multi-environment banking. Automate infrastructure and processes. Prepare infrastructure for SOC2 certification. Hire and lead the team of 5 engineers.
+
+- Designed and implemented azure multi-tenant multi-environment infrastructure as code with terraform and GitHub workflows.
+- Implemented GitOps for Kubernetes workload management using ArgoCD
+- Implemented Development environment for low code platform based on Knative and Camel-K
+- Implemented observability, security monitoring SOC controls and incident management.
+- Designed and implemented PKI for client MTLS
+
+_Azure, AKS, Azure APIm, Integration Platform, Azure EntraID, PIM (Privileged Identity Management), DataBricks, GitHub Actions, Terraform, IaC, CI / CD, DevSecOps, Helm, ArgoCD, GitOps, Istio, Knative, Camel-K, Low Code Platform, Azure Service Operator, Python, Containers, Container Security, Kubernetes, Kubernetes Security, Observability, DataDog, Disaster Recovery, Automation, SOC2 compliance_
 
 ### Senior DevOps Engineer
 
-**July 2021 – June 2023** · [BUX](https://getbux.com) *Amsterdam, The Netherlands*
+**Jul 2021 – Jun 2023**
 
-_Google Cloud, FluxCD, Kubernetes, GKE, Terraform, HELM, GitHub Actions, Docker, CI/CD, Kafka, RabbitMQ, Istio, Elasticsearch_
+[BUX B.V.](https://getbux.com) · Amsterdam, The Netherlands
 
-- Modernized Google Cloud infrastructure and CI/CD by migrating legacy IaC to modular Terraform / GitHub Actions automation with approval capability
-- Consolidated Jenkins/TeamCity CI/CD into GitHub Actions and GitOps
+Managing Google Cloud Infrastructure and CI/CD processes.
+
+- Migrated infrastructure as code from shell scripts to Terraform managed by GitHub Actions.
+- Unified and migrated CI/CD from Jenkins and TeamCity to GitHub Actions.
+
+_Google Cloud, FluxCD, GitOps, Kubernetes, GKE, Automation, Terraform, Helm, GitHub Actions, Docker, Containers, CI / CD, Kafka, RabbitMQ, Istio, Elasticsearch_
 
 ### Senior IT Engineer
 
-**Jan. 2021 – June 2021** · [ABN AMRO](https://www.abnamro.nl) (Via Infosys) *Amsterdam, The Netherlands*
+**Jan 2021 – Jun 2021**
 
-_Azure, Ansible, Murex, Oracle, Azure DevOps, PowerShell, NetApp Volumes_
+[ABN AMRO](https://www.abnamro.nl) (contract via Infosys) · Amsterdam, The Netherlands
 
-- Automated Configuration as Code workflows in Ansible and Azure DevOps while migrating the Murex stack from on-premises data centers to Azure
+Migrate Murex from On-Prem to Azure Cloud
+
+- Automated Murex configuration with Ansible and Azure DevOps
+- Automated provisioning of large-size Oracle data volumes with Azure NetApps
+
+_Azure, Ansible, Automation, Murex, Oracle, RedHat Enterprise Linux, Azure DevOps, PowerShell, NetApp Volumes_
 
 ### Site Reliability Engineer
 
-**Feb. 2020 – Dec. 2020** · [XLinQ](https://www.xlinq.io/) ([ING](http://ing.nl)) via [Levy Professionals](https://levy-professionals.com) *Amsterdam, The Netherlands*
+**Feb 2020 – Dec 2020**
 
-_Azure, AKS, Docker, CI/CD, Kubernetes, Container Security, Automation, SIEM, IaC, PowerShell, Pipelines, Azure DevOps, Aqua Security, Monitoring, Application Security_
+[ING](http://ing.nl) ([XLinQ](https://www.xlinq.io), contract via Levy Professionals) · Amsterdam, The Netherlands
 
-- Built Azure cloud and containerized microservice automation
-- Security monitoring and SIEM detection rules in Azure Sentinel to strengthen application security and operational visibility
+Infrastructure development, CI/CD, application security and process automation.
+
+- Azure Cloud infrastructure design and automation.
+- Microservices design and full lifecycle implementation (build, test, Kubernetes deploy).
+- Azure DevOps CI/CD.
+- Implemented infrastructure/application monitoring with Azure Monitoring and Log Analytics.
+- Security monitoring. Implementation of CISO and SEM rules with Azure Sentinel.
+
+_Azure, Azure Monitoring, AKS, Azure DevOps, Azure Sentinel, Docker, Containers, CI / CD, Kubernetes, Container Security, Automation, SEM, IaC, PowerShell, Aqua Security Monitoring, Application Security_
 
 ### Senior DevOps Engineer
 
-**June 2018 – Jan. 2020** · [PitneyBowes](https://www.pitneybowes.com) *TX, USA, remote contract*
+**Jun 2018 – Jan 2020**
 
-_CI/CD, Docker, Kubernetes, Jenkins, Kafka, Azure, AKS, AWS, PowerShell, TeamCity, Container Security, Automation, Airflow, H2O, IaC_
+[PitneyBowes](https://www.pitneybowes.com) · TX, USA, Remote
 
-- Containerized a .NET event-processing stack, automated Kafka-to-Kinesis data synchronization, and migrated CI/CD and dev workloads from Azure to AWS
+Migrated a complex .NET event-processing application from Linux VM's to containers and Kubernetes.
 
-### Contractor / Freelancer DevOps
+- Automated CI/CD for containers and Kubernetes
+- Implemented events synchronization from Kafka to AWS Kinesis.
+- Migrated infrastructure from Azure to AWS (development and CI/CD).
+- Implemented ML pipelines and model deployment.
 
-**May 2010 – May 2018** · Various projects *Contractor / Freelancer*
+_CI / CD, Docker, Containers, Kubernetes, Helm, Jenkins, Kafka, Azure, Azure DevOps, AKS, AWS, Linux, PowerShell, TeamCity, Automation, ML Workflows, Airflow, H2O, MS SQL Server, .Net Core_
 
-_VMware, Private Cloud, Ansible, Linux, AWS, Docker, Oracle, DBA, Automation, WEB, DNS domains, TLS / SSL_
+### DevOps Engineer
 
-- Architected PCI-DSS-compliant private/public cloud infrastructure from concept to production and optimized distributed database and network infrastructure for high-throughput IoT platforms
+**May 2010 – May 2018**
+
+Various projects (Contractor / Freelancer) · Remote
+
+Designed, implemented and supported private and public cloud infrastructure for various web applications.
+
+- Cloud and hybrid infrastructure for high-load web
+- Prepared and certified infrastructure / application PCI DSS
+
+_Puppet, VMware, Private Cloud, On-Premise, AWS, DigitalOcean, Hetzner, Linode, Ansible, Automation, Docker, Oracle, RedHat Enterprise Linux, Linux, MySQL, PostgreSQL, MongoDB, MS SQL Server, WEB, FinOps, DNS domain management, PCI DSS compliance, Disaster Recovery_
 
 ## Education
 
-**1998–2003** · [Odesa State Polytechnic University](https://op.edu.ua/en) · Computer and Network Systems
-
----
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aaheiev)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/aaheiev)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:andrii.aheiev+resume2026@outlook.com)
+**Computer and Network Systems** · 1998 - 2003<br>
+[Odesa Polytechnic National University](https://op.edu.ua/en) · AM981

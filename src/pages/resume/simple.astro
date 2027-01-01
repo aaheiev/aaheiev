@@ -1,13 +1,30 @@
 ---
+import Company from '../../components/Company.astro';
 import ExperienceDescription from '../../components/ExperienceDescription.astro';
 import ResumeLayout from '../../layouts/ResumeLayout.astro';
 import { experience } from '../../components/experience';
 import { education } from '../../components/education';
 import { skills } from '../../components/skills';
+import { techSkills } from '../../components/tech-skills';
+
+const profile = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Andrii Aheiev',
+  knowsAbout: techSkills.map(({ category, skill, experience }) => ({
+    '@type': 'DefinedTerm',
+    name: skill || category,
+    ...(category && skill && { inDefinedTermSet: { '@type': 'DefinedTermSet', name: category } }),
+    description: `Experience: ${experience}`,
+  })),
+};
+
+// Escape HTML delimiters so Markdown content cannot close the JSON-LD script.
+const profileJson = JSON.stringify(profile).replaceAll('<', '\\u003c');
 ---
 
 <ResumeLayout title="Andrii Aheiev | Resume">
-  <article class="container px-4 py-4">
+  <article class="simple-resume container px-4 py-4">
     <header>
       <button class="btn float-sm-end mb-3 d-print-none" id="print-resume">
         Print / Save as PDF
@@ -25,7 +42,7 @@ import { skills } from '../../components/skills';
     <section>
       <h2>Technical skills</h2>
       <ul class="list-unstyled small row row-cols-1 row-cols-md-2 gy-1">
-        {skills.map((skill) => <li>{skill}</li>)}
+        {skills.map(({ category, tools }) => <li>{`${category}: ${tools.join('/')}`}</li>)}
       </ul>
     </section>
 
@@ -38,11 +55,10 @@ import { skills } from '../../components/skills';
             <span class="small fw-semibold">{job.period}</span>
           </div>
           <p class="mb-2">
-            {job.url ? <a href={job.url}>{job.company}</a> : job.company}
-            {job.related.map((url) => <span> · <a href={url}>{new URL(url).hostname.replace(/^www[.]/, '')}</a></span>)} &middot; {job.place}
+            <Company parts={job.company} /> &middot; {job.place}
           </p>
           <ExperienceDescription description={job.description} />
-          <p class="small text-muted">{job.tech}</p>
+          <p class="small text-muted">{job.technologies.join(', ')}</p>
         </section>
       ))}
     </section>
@@ -58,47 +74,7 @@ import { skills } from '../../components/skills';
       ))}
     </section>
   </article>
+  <script type="application/ld+json" is:inline set:html={profileJson}></script>
 </ResumeLayout>
 
-<script>
-  document.getElementById('print-resume')?.addEventListener('click', () => window.print());
-</script>
-
-<style>
-  article {
-    --bs-primary: #111;
-    --bs-secondary-color: #555;
-    max-width: 56rem;
-    color: #222;
-    background: #fff;
-  }
-  h1, h3 { color: #000; }
-  article :global(a) { color: #444; text-underline-offset: .15em; }
-  article :global(a:hover) { color: #000; }
-  .btn {
-    --bs-btn-color: #222;
-    --bs-btn-border-color: #555;
-    --bs-btn-hover-color: #fff;
-    --bs-btn-hover-bg: #222;
-    --bs-btn-hover-border-color: #222;
-    --bs-btn-active-color: #fff;
-    --bs-btn-active-bg: #000;
-    --bs-btn-active-border-color: #000;
-    --bs-btn-focus-shadow-rgb: 80, 80, 80;
-  }
-  article :global(:focus-visible) { outline: 2px solid #444; outline-offset: 3px; }
-  h2 {
-    margin: 2rem 0 1rem;
-    padding-bottom: .4rem;
-    border-bottom: 1px solid #aaa;
-    color: var(--bs-primary);
-    font-size: 1.25rem;
-    font-weight: 800;
-  }
-  @media print {
-    article { font-size: 10pt; padding: 0 !important; }
-    h2 { margin: 1rem 0 .5rem; break-after: avoid; }
-    section section, li { break-inside: avoid; }
-    article :global(a) { color: inherit; text-decoration: none; }
-  }
-</style>
+<script src="../../scripts/print-resume.js"></script>

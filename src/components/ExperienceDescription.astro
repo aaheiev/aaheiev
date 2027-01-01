@@ -9,12 +9,4 @@ interface Props {
 const html = marked.parse(Astro.props.description, { async: false });
 ---
 
-<div class="description" set:html={html} />
-
-<style>
-  .description :global(p) { margin-bottom: .75rem; }
-  .description :global(ul), .description :global(ol) { padding-left: 1.25rem; }
-  .description :global(li) { padding-left: .25rem; margin-bottom: .4rem; }
-  .description :global(li::marker) { color: var(--bs-primary); }
-  .description > :global(:last-child) { margin-bottom: 0; }
-</style>
+<div class="experience-description" set:html={html} />

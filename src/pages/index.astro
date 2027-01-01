@@ -1,66 +1,30 @@
 ---
+import About from '../components/About.astro';
 import Layout from '../layouts/Layout.astro';
-import SvgDots from '../components/SvgDots.astro';
+import Resume from '../components/Resume.astro';
+import Contact from '../components/Contact.astro';
+import Home from '../components/Home.astro';
 ---
 
-<Layout title="Personal - Start Bootstrap Theme">
-  <header class="py-5">
-    <div class="container px-5 pb-5">
-      <div class="row gx-5 align-items-center">
-        <div class="col-xxl-5">
-          <div class="text-center text-xxl-start">
-            <div class="badge bg-gradient-primary-to-secondary text-white mb-4">
-              <div class="text-uppercase">Platform &middot; Infrastructure &middot; DevSecOps &amp; SRE &middot; FinTech</div>
-            </div>
-            <div class="fs-3 fw-light text-muted">Design, secure and automate</div>
-            <h1 class="display-3 fw-bolder mb-5"><span class="text-gradient d-inline">Platform and infrastructure</span></h1>
-            <div class="d-grid gap-3 d-sm-flex justify-content-sm-center justify-content-xxl-start mb-3">
-              <a class="btn btn-primary btn-lg px-5 py-3 me-sm-3 fs-6 fw-bolder" href="/resume">Resume</a>
-              <a class="btn btn-outline-dark btn-lg px-5 py-3 fs-6 fw-bolder" href="/projects">Projects</a>
-            </div>
-          </div>
-        </div>
-        <div class="col-xxl-7">
-          <div class="d-flex justify-content-center mt-5 mt-xxl-0">
-            <div class="profile bg-gradient-primary-to-secondary">
-              <img class="profile-img" src="/assets/profile.png" alt="Profile" />
-              <div class="dots-1"><SvgDots /></div>
-              <div class="dots-2"><SvgDots /></div>
-              <div class="dots-3"><SvgDots /></div>
-              <div class="dots-4"><SvgDots /></div>
-            </div>
-          </div>
-        </div>
-      </div>
+<Layout title="Andrii Aheiev | Platform Engineering">
+  <header id="home" class="page-section">
+    <div class="site-container">
+      <Home />
     </div>
   </header>
-  <section class="bg-light py-5">
-    <div class="container px-5">
-      <div class="row gx-5 justify-content-center">
-        <div class="col-xxl-8">
-          <div class="text-center my-5">
-            <h2 class="display-5 fw-bolder">
-              <span class="text-gradient d-inline">About Me</span>
-            </h2>
-            <p class="lead fw-light mb-4">
-              Principal/Staff platform / DevSecOps engineer with 15+ years across private and public clouds,
-              CI/CD, automation and security, with 5 years in fintech.
-            </p>
-            <p>
-              Working both with legacy enterprise and modern agentic-ready systems.
-            </p>
-            <p class="text-muted">
-              Lead with the scope you own and the infrastructure problems you solve for cloud, reliability, and delivery.
-            </p>
-            <hr />
-            <div class="d-flex justify-content-center fs-2 gap-4">
-              <a class="text-gradient" href="https://www.facebook.com/andrii.ageiev" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-              <a class="text-gradient" href="https://www.linkedin.com/in/aaheiev" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-              <a class="text-gradient" href="https://github.com/aaheiev" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
-            </div>
-          </div>
-        </div>
-      </div>
+  <section id="about" class="page-section bg-white">
+    <div class="site-container text-center">
+      <About />
+    </div>
+  </section>
+  <section id="resume" class="page-section bg-light">
+    <div class="site-container">
+      <Resume />
+    </div>
+  </section>
+  <section id="contact" class="page-section bg-white border-top">
+    <div class="site-container">
+      <Contact />
     </div>
   </section>
 </Layout>

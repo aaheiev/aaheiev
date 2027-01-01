@@ -1,0 +1,38 @@
+.simple-resume {
+  --bs-primary: #111;
+  --bs-secondary-color: #555;
+  max-width: 56rem;
+  overflow-wrap: anywhere;
+  color: #222;
+  background: #fff;
+
+  h1, h3 { color: #000; }
+  a { color: #444; text-underline-offset: .15em; }
+  a:hover { color: #000; }
+  .btn {
+    --bs-btn-color: #222;
+    --bs-btn-border-color: #555;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #222;
+    --bs-btn-hover-border-color: #222;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #000;
+    --bs-btn-active-border-color: #000;
+    --bs-btn-focus-shadow-rgb: 80, 80, 80;
+  }
+  :focus-visible { outline: 2px solid #444; outline-offset: 3px; }
+  h2 {
+    margin: 2rem 0 1rem;
+    padding-bottom: .4rem;
+    border-bottom: 1px solid #aaa;
+    color: var(--bs-primary);
+    font-size: 1.25rem;
+    font-weight: 800;
+  }
+  @media print {
+    & { font-size: 10pt; padding: 0 !important; }
+    h2 { margin: 1rem 0 .5rem; break-after: avoid; }
+    section section, li { break-inside: avoid; }
+    a { color: inherit; text-decoration: none; }
+  }
+}

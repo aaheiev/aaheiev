@@ -1,9 +1,8 @@
 ---
 projects:
 - 2026-04:
-    company: EuroCTP
+    company: '[EuroCTP B.V.](https://euroctp.eu)'
     title: Principal Systems Engineer / Lead DevOps
-    url: https://euroctp.eu
     period: 2026-04-01 - now
     location: Amsterdam, The Netherlands
     description: |
@@ -53,9 +52,8 @@ projects:
       - Disaster Recovery
       - ServiceNow CMDB
 - 2023-07:
-    company: BackBase (GrandCentral)
+    company: '[BackBase (GrandCentral)](https://www.backbase.com/grandcentral)'
     title: Principal Systems / Platform Engineer
-    url: https://www.backbase.com/grandcentral
     period: 2023-07-01 - 2026-03-31
     location: Amsterdam, The Netherlands
     description: |
@@ -99,9 +97,8 @@ projects:
       - Automation
       - SOC2 compliance
 - 2021-07:
-    company: BUX
+    company: '[BUX B.V.](https://getbux.com)'
     title: Senior DevOps Engineer
-    url: https://getbux.com
     period: 2021-07-01 - 2023-06-30
     location: Amsterdam, The Netherlands
     description: |
@@ -126,9 +123,8 @@ projects:
       - Istio
       - Elasticsearch
 - 2021-01:
-    company: ABN AMRO (contract via Infosys)
+    company: '[ABN AMRO](https://www.abnamro.nl) (contract via Infosys)'
     title: Senior IT Engineer
-    url: https://www.abnamro.nl
     period: 2021-01-01 - 2021-06-30
     location: Amsterdam, The Netherlands
     description: |
@@ -146,11 +142,8 @@ projects:
       - PowerShell
       - NetApp Volumes
 - 2020-02:
-    company: ING (XLinQ, contract via Levy Professionals)
+    company: '[ING](http://ing.nl) ([XLinQ](https://www.xlinq.io), contract via Levy Professionals)'
     title: Site Reliability Engineer
-    urls:
-      - http://ing.nl
-      - https://www.xlinq.io
     period: 2020-02-01 - 2020-12-31
     location: Amsterdam, The Netherlands
     description: |
@@ -178,9 +171,8 @@ projects:
       - Aqua Security Monitoring
       - Application Security
 - 2018-06:
-    company: PitneyBowes
+    company: '[PitneyBowes](https://www.pitneybowes.com)'
     title: Senior DevOps Engineer
-    url: https://www.pitneybowes.com
     period: 2018-06-01 - 2020-01-31
     location: TX, USA, Remote
     description: |

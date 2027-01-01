@@ -1,0 +1,30 @@
+---
+import AgentLayout from '../../layouts/AgentLayout.astro';
+import Company from '../../components/Company.astro';
+import ExperienceDescription from '../../components/ExperienceDescription.astro';
+import { experience } from '../../components/experience';
+---
+
+<AgentLayout title="Professional experience">
+  {experience.map(job => (
+    <article id={`role-${job.startDate}`}>
+      <h2>{job.title}</h2>
+      <dl>
+        <dt>Company</dt>
+        <dd><Company parts={job.company} /></dd>
+        <dt>Location</dt>
+        <dd>{job.place}</dd>
+        <dt>Start date</dt>
+        <dd><time datetime={job.startDate}>{job.startDate}</time></dd>
+        <dt>End date</dt>
+        <dd>{job.endDate ? <time datetime={job.endDate}>{job.endDate}</time> : 'Present'}</dd>
+      </dl>
+      <h3>Responsibilities and achievements</h3>
+      <ExperienceDescription description={job.description} />
+      <h3>Key technologies</h3>
+      <ul>
+        {job.technologies.map(technology => <li>{technology}</li>)}
+      </ul>
+    </article>
+  ))}
+</AgentLayout>

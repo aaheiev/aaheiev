@@ -5,3 +5,16 @@ body,
 html {
     height: 100%;
 }
+.site-container {
+    width: 100%;
+    max-width: 1040px;
+    margin-inline: auto;
+    padding-inline: clamp(1rem, 3vw, 1.5rem);
+}
+
+.site-main { padding-top: $navbar-height; }
+
+.page-section {
+    scroll-margin-top: $navbar-height;
+    padding-block: $section-padding;
+}

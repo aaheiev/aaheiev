@@ -1,19 +1,12 @@
-// Variables
-
-// Override Bootstrap Colors
-$blue: #1e30f3;
-$pink: #e21e80;
-
-// Redefine Bootstrap State Colors
-$primary: $blue;
-$secondary: $pink;
-
-// Bootstrap Variable Functions
-$enable-negative-margins: true;
-
-// Override Bootstrap Typography Variables
-$font-family-sans-serif: 'Plus Jakarta Sans';
-$font-weight-light: 200;
-
-// Custom Border Variables
-$border-radius-xl: 1rem;
+// Start Bootstrap Creative palette and typography.
+$orange: #f4623a;
+$brown: #5c4d42;
+$navbar-height: 4.5rem;
+$section-padding: clamp(3rem, 6vw, 5rem);
+$primary: $orange;
+$link-color: #b83b18;
+$font-family-sans-serif: "Merriweather Sans", system-ui, sans-serif;
+$font-family-base: "Merriweather", Georgia, serif;
+$headings-font-family: $font-family-sans-serif;
+$btn-font-family: $font-family-sans-serif;
+$headings-font-weight: 700;

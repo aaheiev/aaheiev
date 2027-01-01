@@ -6,7 +6,7 @@
 
 ### Design, secure and automate cloud infrastructure and processes
 
-Principal/Staff platform engineer with 15+ years across private and public clouds, CI/CD, automation and security, with 5 years in fintech. Lead with the scope you own and the infrastructure problems you solve for cloud, reliability, and delivery.
+Principal/Staff platform engineer with 15+ years across private and public clouds, CI/CD, automation and security, with 5 years in fintech. Lead with the scope you own and the infrastructure problems you solve for cloud, [reliability](), and delivery.
 
 </div>
 
