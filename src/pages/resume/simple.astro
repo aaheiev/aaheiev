@@ -1,4 +1,7 @@
 ---
+import LinkedIn from 'bootstrap-icons/icons/linkedin.svg';
+import GitHub from 'bootstrap-icons/icons/github.svg';
+import Globe from 'bootstrap-icons/icons/globe2.svg';
 import Company from '../../components/Company.astro';
 import ExperienceDescription from '../../components/ExperienceDescription.astro';
 import ResumeLayout from '../../layouts/ResumeLayout.astro';
@@ -35,8 +38,20 @@ const profileJson = JSON.stringify(profile).replaceAll('<', '\\u003c');
         I design, secure and automate infrastructure across public and private clouds.
         I have over 15 years of experience in platform engineering, including five in fintech.
       </p>
-      <a href="https://www.linkedin.com/in/aaheiev">linkedin.com/in/aaheiev</a>
-      &middot; <a href="https://github.com/aaheiev">github.com/aaheiev</a>
+      <div class="profile-links">
+        <a href="https://www.linkedin.com/in/aaheiev" aria-label="LinkedIn" title="LinkedIn">
+          <LinkedIn aria-hidden="true" />
+          <span class="d-none d-print-inline">linkedin.com/in/aaheiev</span>
+        </a>
+        <a href="https://github.com/aaheiev" aria-label="GitHub" title="GitHub">
+          <GitHub aria-hidden="true" />
+          <span class="d-none d-print-inline">github.com/aaheiev</span>
+        </a>
+        <a href="https://aaheiev.github.io">
+          <Globe aria-hidden="true" />
+          https://aaheiev.github.io
+        </a>
+      </div>
     </header>
 
     <section>
