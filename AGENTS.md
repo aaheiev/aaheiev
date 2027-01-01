@@ -57,7 +57,7 @@ Tickets (GitHub issues) are the source of truth for planned work. The local
 copies in `docs/tasks/` are working files.
 
 - **Remote source:** issues in https://github.com/aaheiev/aaheiev, tracked in
-  the GitHub Project https://github.com/users/aaheiev/projects/3/views/1.
+  the GitHub Project https://github.com/users/aaheiev/projects/5.
 - **Local copy:** `docs/tasks/<number>-<slug>.md`, one file per issue. Each
   file has a metadata header (state, URL, author, dates, labels, assignees)
   and a `## Description` section. The remote issue wins on conflict.
@@ -72,7 +72,7 @@ use raw API tokens in commands. Always pass `-R aaheiev/aaheiev`.
 | List issues | `gh issue list -R aaheiev/aaheiev --state all` |
 | Read an issue | `gh issue view <n> -R aaheiev/aaheiev --json number,title,state,labels,body,url,author,createdAt,closedAt,assignees,comments` |
 | Update an issue body | `gh issue edit <n> -R aaheiev/aaheiev --body-file <file>` |
-| Add an issue to the project | `gh project item-add 3 --owner aaheiev --url <issue-url>` |
+| Add an issue to the project | `gh project item-add 5 --owner aaheiev --url <issue-url>` |
 
 - Project commands need the `project` token scope. If `gh` reports a missing
   scope, ask the user to run `gh auth refresh -s project`. Do not work around it.

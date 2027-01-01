@@ -45,6 +45,13 @@
     }
   }
 
+  .release-version {
+    margin-inline-start: .5rem;
+    color: $gray-600;
+    font-size: .75rem;
+    font-weight: 400;
+  }
+
   .social-links { gap: .75rem; }
 
   .social-links a, .to-top {
